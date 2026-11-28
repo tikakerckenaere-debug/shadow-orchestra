@@ -67,6 +67,7 @@ Instead of pressing physical keys, you interact with an 8×8 Time-of-Flight ToF 
 |---|---|
 | RP2040-Zero | Microcontroller |
 | Custom Fri3d ToF sensor | 8×8 distance measurements |
+(You can use any develpment board with a tof sensor but this is the one i had lying around)
 
 ##  Software
 
