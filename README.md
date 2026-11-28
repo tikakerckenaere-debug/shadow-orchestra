@@ -68,6 +68,9 @@ Instead of pressing physical keys, you interact with an 8×8 Time-of-Flight ToF 
 | RP2040-Zero | Microcontroller |
 | Custom Fri3d ToF sensor | 8×8 distance measurements |
 (You can use any develpment board with a tof sensor but this is the one i had lying around)
+<img width="1200" height="1600" alt="1000058149" src="https://github.com/user-attachments/assets/7d4d3b5a-81f7-4170-8ab9-a13122e2308b" />
+<img width="1200" height="1600" alt="1000058150" src="https://github.com/user-attachments/assets/8545d9b1-b6fd-4da5-9b90-c8833471db8a" />
+
 
 ##  Software
 
@@ -103,4 +106,12 @@ It's an opportunity to learn building something of my own, experimenting with ha
   <b>Let's make some noise! </b>
   <b>WHOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO</b>
 </p>
+<img width="3072" height="4080" alt="IMG_20261107_223335284" src="https://github.com/user-attachments/assets/100cc7d5-b015-4d0b-9d8a-ee1648b53064" />
+<img width="3072" height="4080" alt="IMG_20261107_130114874" src="https://github.com/user-attachments/assets/e4b0e150-cfeb-4167-9816-16a1c1806568" />
+<img width="1138" height="823" alt="image (1)" src="https://github.com/user-attachments/assets/e832e822-9d9f-4ffa-9a6e-6757bb0a3d08" />
+
+
+<img width="902" height="563" alt="journal2" src="https://github.com/user-attachments/assets/91075080-6a63-4239-bf4e-c3bf378076a3" />
+<img width="629" height="533" alt="journal 2day" src="https://github.com/user-attachments/assets/62568c6c-51b1-43e0-999e-cb01208dae61" />
+![Uploading 1000057473.jpg…]()
 
