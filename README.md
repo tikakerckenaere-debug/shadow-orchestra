@@ -1,6 +1,9 @@
 
 
-<h1 align="center">🎵 Shadow Orchestra</h1>
+<h1 align="center"> Shadow Orchestra!!!</h1>
+<p align="center">
+  <b>HEYYYY</b>
+</p>
 
 <p align="center">
   <i>An invisible instrument controlled by movement.</i>
@@ -91,11 +94,9 @@ The instrument is fully functional, but there's still room for improvement:
 - [ ] Make the instrument more portable.
       -possibly making it work without my laptop and with buzzers first
 
-## 🎼 About the project
+##  About the project
 
-Shadow Orchestra is a hands-on exploration of electronics, programming, sensors and music.
-
-It's an opportunity to learn by building something of my own, experimenting with hardware and combining technologies that I find interesting.
+It's an opportunity to learn building something of my own, experimenting with hardware and combining technologies that I find cool
 
 <p align="center">
   <b>Let's make some noise! </b>
