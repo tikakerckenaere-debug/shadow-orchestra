@@ -1,0 +1,24 @@
+
+
+# — Bill of Materials
+
+> Components and costs required to build Shadow Orchestra.
+
+## Components
+
+| Component | Qty | Supplier | Price |
+|:---|:---:|:---:|---:|
+| RP2040-Zero | 1 | [AliExpress](https://www.aliexpress.com/w/wholesale-rp2040-zero.html) | €4.24 |
+| ToF Sensor Dev Board | 1 | [AliExpress](https://nl.aliexpress.com/w/wholesale-tof-.html?spm=a2g0o.productlist.search.0) | €2.70 |
+| USB Cable | 1 | — | TBD |
+
+## Cost summary
+
+| | Cost |
+|:---|---:|
+| Subtotal (known prices) | **€6.94** |
+| Total | **€6.94 + USB cable** |
+
+**Project:** Shadow Orchestra  
+**Currency:** EUR (€)
+
