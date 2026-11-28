@@ -109,7 +109,7 @@ It's an opportunity to learn building something of my own, experimenting with ha
 <img width="3072" height="4080" alt="IMG_20261107_223335284" src="https://github.com/user-attachments/assets/100cc7d5-b015-4d0b-9d8a-ee1648b53064" />
 <img width="3072" height="4080" alt="IMG_20261107_130114874" src="https://github.com/user-attachments/assets/e4b0e150-cfeb-4167-9816-16a1c1806568" />
 <img width="1138" height="823" alt="image (1)" src="https://github.com/user-attachments/assets/e832e822-9d9f-4ffa-9a6e-6757bb0a3d08" />
-
+ 
 
 <img width="902" height="563" alt="journal2" src="https://github.com/user-attachments/assets/91075080-6a63-4239-bf4e-c3bf378076a3" />
 <img width="629" height="533" alt="journal 2day" src="https://github.com/user-attachments/assets/62568c6c-51b1-43e0-999e-cb01208dae61" />
