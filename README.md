@@ -71,6 +71,10 @@ Instead of pressing physical keys, you interact with an 8×8 Time-of-Flight ToF 
 <img width="1200" height="1600" alt="1000058149" src="https://github.com/user-attachments/assets/7d4d3b5a-81f7-4170-8ab9-a13122e2308b" />
 <img width="1200" height="1600" alt="1000058150" src="https://github.com/user-attachments/assets/8545d9b1-b6fd-4da5-9b90-c8833471db8a" />
 
+<h1>This is how you could wire them:</h1>
+<img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/2c5ddabf-7e40-431a-9c96-3d3e9f45bf58" />
+
+
 
 ##  Software
 
