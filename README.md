@@ -6,38 +6,30 @@
 </p>
 
 <p align="center">
-  <i>An invisible instrument controlled by movement.</i>
+  An invisible instrument controlled by your hand <br> <i>( or face, or an object or your feet, everything is possible)</i>
 </p>
 
 <p align="center">
-  A combination of music, electronics,  sensors and a little bit of magic
+  A combination of music, electronics, sensors and a lot of Tika_crazy magic
 </p>
 
-##  What's Shadow Orchestra?
+<h2> What <b>IS</b> shadow orchestra?</h2>
 
 I like music. I'm interested in sensors, electronics and programming, and I loooove learning new things.
 
-So I combine all three!
+So I combine all three! (hope you'll have fun)
 
-Shadow Orchestra is an interactive musical instrument that turns hand movements into piano sounds. "so cooool!"
+Shadow Orchestra is a musical instrument that turns movements into piano sounds (or any kinda sounds with the right libraries) "so cooool!" (heh i know)
 
-Instead of pressing physical keys, you interact with an 8×8 Time-of-Flight ToF sensor grid. The sensor detects distances across different zones, and these measurements are used to trigger musical notes.
+Instead of pressing physical keys or having your fingers bleed due to practicing harp, you interact with an 8×8 Time-of-Flight ToF sensor <br> (my favorite sensor) The sensor detects distances across different zones, and these measurements are used to trigger notes
 
-<b>Are you ready to see some music magic?<b>
+<b>Are you ready to see some music magic?</b>
 
-##  How it works?
+<h2>Okay okay, so a sensor and then piano notes but uuh? how??????</h2>
 
 <p align="center">
-  <b>code<b>
- ↓
-     <br>
-  <b>USB Serial</b>
-     ↓
-     <br>
-  <b>RP2040-Zero</b>
-  ↓
     <br>
-  <b>Hand movements</b>
+  <b>movements</b>
   ↓
   <br>
   <b>8×8 ToF sensor</b>
@@ -49,62 +41,56 @@ Instead of pressing physical keys, you interact with an 8×8 Time-of-Flight ToF 
   <b>USB Serial</b>
   ↓
   <br>
-  <b>Python processing</b>
+  <b>Python (not the snake, i hope i don't like snakes)</b>
+  <br>
+  <b>VS python</b> (stuipid, ofcourse not the snake)
   ↓
   <br>
-  <b> Piano sounds</b>
+  <b> beautiful music (or not)</b>
 </p>
 
-1. The ToF sensor detects objects and movements.
-2. The RP2040-Zero reads the sensor measurements.
-3. Data is transmitted to a computer over USB serial.
-4. A Python program processes the incoming data.
-5. Different zones of the sensor grid trigger different piano notes. eeeeeeeh yay
+1. The ToF sensor sends lazers (hehe)
+2. The RP2040-Zero reads the measerments of the tof (lazer) hehe
+3. Data goes to my laptop (magic)
+4. My python eats the data
+5. Python shits it out and bam, music
+ <br>
+<p> ( when you gotta go you gotta go ) no shame</p>
 
-##  Hardware
+<h2>What are you even using for this? </h2>
 
-| Component | Purpose |
-|---|---|
-| RP2040-Zero | Microcontroller |
-| Custom Fri3d ToF sensor | 8×8 distance measurements |
+- RP 2040-Zero : microcontroller
+- 9x9 distance measurements : tof sensor board
+  
 (You can use any develpment board with a tof sensor but this is the one i had lying around)
 <img width="1200" height="1600" alt="1000058149" src="https://github.com/user-attachments/assets/7d4d3b5a-81f7-4170-8ab9-a13122e2308b" />
 <img width="1200" height="1600" alt="1000058150" src="https://github.com/user-attachments/assets/8545d9b1-b6fd-4da5-9b90-c8833471db8a" />
 
-<h1>This is how you could wire them:</h1>
+<h1>This is how i wired them:</h1>
 <img width="722" height="346" alt="image" src="https://github.com/user-attachments/assets/2c5ddabf-7e40-431a-9c96-3d3e9f45bf58" />
 
 
 
-##  Software
+<h2> Okay buy uuh what bout the code then??</h2>
 
--pianopy + synthiser
+so first i made code on arduino ide you'll have to install the board 
+then i went on vs code and worked with python code and installed piano.py 
+https://pypi.org/project/pianopy/ here you'll find how to install
+and then uuh yeh search that web
 
-##  Demonstration
 
-<>
+<h2>What it can't like do yet </h2>
 
+- multiple notes at once
+
+<h2> What i'm gonna do eventually to like make it better etc</h2>
 <p align="center">
-  <i>Video demonstration coming here!</i>
+- volume control by like the distance 
+- add lights or like something physical to look at to make it beatifullll
+- Make the instrument more portable so i can put it like in my clothes or something, without laptop, could maybe use buzzers first then
 </p>
 
-##  Current limitations
-
-The instrument is fully functional, but there's still room for improvement:
-
-- control of the volume by distance
-
-## Future possibilities
-
-- [ ] Add volume control through hand movements.
-- [ ] Experiment with more complex musical interactions.
-- [ ] Explore expanding the sensor setup.
-- [ ] Make the instrument more portable.
-      -possibly making it work without my laptop and with buzzers first
-
-##  About the project
-
-It's an opportunity to learn building something of my own, experimenting with hardware and combining technologies that I find cool
+Iv'e recently found a large interest in anything tech science and hardware related and i also play harp and guitar and i like combining interest so i thought eeeh how bout a shadow orchestra (cool name right? i thought about it very long)
 
 <p align="center">
   <b>Let's make some noise! </b>
@@ -117,5 +103,4 @@ It's an opportunity to learn building something of my own, experimenting with ha
 
 <img width="902" height="563" alt="journal2" src="https://github.com/user-attachments/assets/91075080-6a63-4239-bf4e-c3bf378076a3" />
 <img width="629" height="533" alt="journal 2day" src="https://github.com/user-attachments/assets/62568c6c-51b1-43e0-999e-cb01208dae61" />
-![Uploading 1000057473.jpg…]()
 
