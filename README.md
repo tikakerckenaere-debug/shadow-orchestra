@@ -95,6 +95,10 @@ Iv'e recently found a large interest in anything tech science and hardware relat
 <p align="center">
   <b>Let's make some noise! </b>
   <b>WHOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO</b>
+
+  <h2>Ai usage?</h2>
+  <p>I used ai to transfer my fallen journal to my github </p>
+  
 </p>
 <img width="3072" height="4080" alt="IMG_20261107_223335284" src="https://github.com/user-attachments/assets/100cc7d5-b015-4d0b-9d8a-ee1648b53064" />
 <img width="3072" height="4080" alt="IMG_20261107_130114874" src="https://github.com/user-attachments/assets/e4b0e150-cfeb-4167-9816-16a1c1806568" />
