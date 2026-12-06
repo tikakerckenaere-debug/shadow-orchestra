@@ -71,7 +71,7 @@ Instead of pressing physical keys or having your fingers bleed due to practicing
 
 
 
-<h2> Okay buy uuh what bout the code then??</h2>
+<h2> Okay but what exactly do i need to feed to the python?</h2>
 
 so first i made code on arduino ide you'll have to install the board 
 then i went on vs code and worked with python code and installed piano.py 
@@ -95,9 +95,9 @@ Iv'e recently found a large interest in anything tech science and hardware relat
 <p align="center">
   <b>Let's make some noise! </b>
   <b>WHOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO</b>
-
+</p>
   <h2>Ai usage?</h2>
-  <p>I used ai to transfer my fallen journal to my github </p>
+  <p>I used ai to transfer my fallen journal to my github also my first readme was partly ai written but i've rewritten it all alll myself now and somehwere i probably used claude code for debug perposes </p>
   
 </p>
 <img width="3072" height="4080" alt="IMG_20261107_223335284" src="https://github.com/user-attachments/assets/100cc7d5-b015-4d0b-9d8a-ee1648b53064" />
